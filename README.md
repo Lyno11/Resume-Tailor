@@ -18,6 +18,7 @@ The application is built using a simple, modular architecture relying on standar
 ## 🚀 How to Build This Application from Scratch
 
 Follow these simple steps to recreate this project on your own computer:
+### Prerequisites: Git, Python, VS Code, Google Gemini API Key 
 
 ### Step 1: Set Up Your Project Folder
 1. Create a new folder on your computer (e.g., `Myresume-App`).
